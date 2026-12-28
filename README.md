@@ -1,4 +1,4 @@
-Keir Dorchen
+##Keir Dorchen
 MS Computer Science @ Columbia University
 
 Interested in systems software, operating systems, and performance engineering.
