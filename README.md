@@ -1,5 +1,11 @@
-## Hi there 👋
+Keir Dorchen
+MS Computer Science @ Columbia University
 
+Interested in systems software, operating systems, and performance engineering.
+
+Technical Interests
+
+Linux kernel development · C · Systems programming · Performance optimization · Machine learning systems
 <!--
 **kdorch11/kdorch11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
