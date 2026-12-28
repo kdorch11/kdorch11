@@ -1,11 +1,20 @@
-##Keir Dorchen
-MS Computer Science @ Columbia University
+# Keir Dorchen
+- MS Computer Science @ Columbia University
 
-Interested in systems software, operating systems, and performance engineering.
+- Interested in systems software, operating systems, and performance engineering.
 
-Technical Interests
 
-Linux kernel development · C · Systems programming · Performance optimization · Machine learning systems
+## Selected Projects
+
+
+## Research
+
+I've coauthored published research at ICML 2026 and TMLR. These papers investigate the learning-theoretic limits of ai agents that have a wide range of possible online self-modification abilities, including algorithmic and even architectural adjustments. We viewed axes such as these in isolation and found that they largely reduced to either a PAC learning analysis of the effective VC dimension induced by the set of states reachable under modification, or a question of computational equivalence. We also propose an effective two-gate policy that judges proposed modifications based both on accuracy and continued generalizability by remaining within a finite complexity class.
+
+As this area of research is still very new, some of these concepts are lacking a universal formalism. For example, we provided our own definitions of a general ai agent and of the five axes for self-modifications.  
+
+
+
 <!--
 **kdorch11/kdorch11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
