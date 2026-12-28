@@ -7,7 +7,12 @@
 ## Selected Projects
 
 - Command line debugger
+
+A tool to track an executable's state at any given instruction. Breakpoints allow a user to pause running and read/write program registers and memory.
+
 - Linux process page table tracking utility
+
+Modifies the linux source code to introduce a few new syscalls. These syscalls provide functionality for a user process (inspector) to retain a copy of a target process's page table. Once tracking is started, the page table copy is updated automatically through various hooks within existing memory management code.
 
 
 ## Research
@@ -16,8 +21,8 @@ I've coauthored published research at ICML 2026 and TMLR. These papers investiga
 
 As this area of research is still very new, some of these concepts are lacking a universal formalism. For example, we provided our own definitions of a general ai agent and of the five axes for self-modifications. 
 
-["Position: Agentic Safety is an Epistemic Property, Not a Behavioral One."]([url](https://openreview.net/pdf?id=30mapdhNKH))
-["On the Statistical Limits of Self-Improving Agents."]([url](https://openreview.net/pdf?id=q4vuDMtYgF))
+- ["Position: Agentic Safety is an Epistemic Property, Not a Behavioral One."](https://openreview.net/pdf?id=30mapdhNKH)
+- ["On the Statistical Limits of Self-Improving Agents."](https://openreview.net/pdf?id=q4vuDMtYgF)
 
 
 
